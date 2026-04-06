@@ -27,7 +27,7 @@
     "vitest": "^4.0.18"
   },
   "dependencies": {
-    "binaryen": "^125.0.0",
+    "binaryen": "^129.0.0",
     "chalk": "^5.6.2",
     "commander": "^14.0.3"
   }
